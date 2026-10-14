@@ -1,0 +1,202 @@
+
+.document-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #26372e;
+  background: #f7f5ec;
+}
+
+.document-page .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 8%;
+  background: #fff;
+  border-bottom: 1px solid #e2e7df;
+}
+
+.document-page .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #245c43;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.document-page .brand-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: white;
+  background: #245c43;
+  border-radius: 8px;
+}
+
+.document-page .nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.document-page .nav-links a {
+  color: #405047;
+  text-decoration: none;
+}
+
+.document-section {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.document-page .section-heading {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.document-page .section-heading > span {
+  color: #537b60;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.document-page .section-heading h2 {
+  margin: 12px 0;
+}
+
+.document-page .section-heading p {
+  color: #68746b;
+  line-height: 1.6;
+}
+
+.document-form {
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e2e7df;
+  border-radius: 10px;
+}
+
+.document-form label {
+  margin-bottom: 7px;
+  font-weight: 500;
+}
+
+.document-form input,
+.document-form select,
+.document-form textarea {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 11px;
+  border: 1px solid #ccd4ca;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.document-form input:focus,
+.document-form select:focus,
+.document-form textarea:focus {
+  outline: 2px solid #a7c2ad;
+  border-color: #245c43;
+}
+
+.document-form textarea {
+  resize: vertical;
+}
+
+.document-form .primary-button {
+  padding: 12px;
+  color: white;
+  background: #245c43;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.document-form .primary-button:hover {
+  background: #194832;
+}
+
+.document-form .primary-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.document-message {
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 6px;
+  overflow-wrap: anywhere;
+}
+
+.document-message p {
+  margin: 0 0 8px;
+}
+
+.document-message p:last-child {
+  margin-bottom: 0;
+}
+
+.document-message.success {
+  color: #1b5e20;
+  background: #e8f5e9;
+}
+
+.document-message.error {
+  color: #b71c1c;
+  background: #ffebee;
+}
+
+.document-note {
+  margin-top: 18px;
+  color: #68746b;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.document-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 8%;
+  color: #68746b;
+  background: #fff;
+  border-top: 1px solid #e2e7df;
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .document-page .navbar {
+    flex-wrap: wrap;
+    padding: 15px 5%;
+  }
+
+  .document-page .nav-links {
+    gap: 12px;
+  }
+
+  .document-section {
+    padding: 30px 15px;
+  }
+
+  .document-form {
+    padding: 20px;
+  }
+
+  .document-footer {
+    flex-direction: column;
+    padding: 20px 5%;
+  }
+}

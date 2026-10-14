@@ -1,0 +1,174 @@
+
+.report-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #26372e;
+  background: #f7f5ec;
+}
+
+.report-page .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 8%;
+  background: #fff;
+  border-bottom: 1px solid #e2e7df;
+}
+
+.report-page .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #245c43;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.report-page .brand-icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  color: white;
+  background: #245c43;
+  border-radius: 8px;
+}
+
+.report-page .nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.report-page .nav-links a {
+  color: #405047;
+  text-decoration: none;
+}
+
+.complaint-section {
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 45px 20px;
+  box-sizing: border-box;
+  flex: 1;
+}
+
+.report-page .section-heading {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.report-page .section-heading > span {
+  color: #537b60;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.report-page .section-heading h2 {
+  margin: 12px 0;
+}
+
+.report-page .section-heading p {
+  color: #68746b;
+  line-height: 1.6;
+}
+
+.complaint-form {
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #e2e7df;
+  border-radius: 10px;
+}
+
+.complaint-form label {
+  margin-bottom: 7px;
+  font-weight: 500;
+}
+
+.complaint-form input,
+.complaint-form select,
+.complaint-form textarea {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 11px;
+  border: 1px solid #ccd4ca;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font: inherit;
+}
+
+.complaint-form input:focus,
+.complaint-form select:focus,
+.complaint-form textarea:focus {
+  outline: 2px solid #a7c2ad;
+  border-color: #245c43;
+}
+
+.complaint-form textarea {
+  resize: vertical;
+}
+
+.complaint-form .primary-button {
+  padding: 12px;
+  color: #fff;
+  background: #245c43;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.complaint-form .primary-button:hover {
+  background: #194832;
+}
+
+.complaint-form .primary-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.form-message {
+  margin-bottom: 0;
+  color: #245c43;
+  line-height: 1.5;
+}
+
+.report-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 8%;
+  color: #68746b;
+  background: #fff;
+  border-top: 1px solid #e2e7df;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .report-page .navbar {
+    flex-wrap: wrap;
+    padding: 15px 5%;
+  }
+
+  .report-page .nav-links {
+    gap: 15px;
+  }
+
+  .complaint-section {
+    padding: 30px 15px;
+  }
+
+  .complaint-form {
+    padding: 20px;
+  }
+
+  .report-footer {
+    flex-direction: column;
+    padding: 20px 5%;
+  }
+}

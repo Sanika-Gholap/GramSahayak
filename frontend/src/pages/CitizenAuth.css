@@ -1,0 +1,184 @@
+
+/* Page background */
+.citizen-auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #f7f3e8, #e8eddf);
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Main card */
+.citizen-auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 34px;
+  background: #fffdf7;
+  border: 1px solid #d7dfcf;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(30, 65, 42, 0.15);
+  box-sizing: border-box;
+}
+
+.citizen-auth-card h1 {
+  margin: 0;
+  text-align: center;
+  color: #174c32;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.auth-subtitle {
+  margin: 10px 0 25px;
+  color: #526456;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Login and Register tabs */
+.auth-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #1d603c;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #1d603c;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  opacity: 1;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.auth-tabs button.active {
+  background: #1d603c;
+  color: #ffffff;
+}
+
+.auth-tabs button:hover {
+  background: #174c32;
+  color: #ffffff;
+}
+
+/* Form heading */
+.citizen-auth-card h2 {
+  margin: 0 0 22px;
+  color: #203d2b;
+  font-size: 22px;
+  text-align: center;
+}
+
+/* Labels */
+.citizen-auth-card label {
+  display: block;
+  margin: 15px 0 7px;
+  color: #263c2d;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Inputs */
+.citizen-auth-card input {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1.5px solid #bdcbbd;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #203328;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  opacity: 1;
+}
+
+.citizen-auth-card input::placeholder {
+  color: #7a867c;
+  opacity: 1;
+}
+
+.citizen-auth-card input:focus {
+  border-color: #1d603c;
+  box-shadow: 0 0 0 3px rgba(29, 96, 60, 0.14);
+}
+
+/* Main button */
+.auth-submit {
+  width: 100%;
+  margin-top: 24px;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #1d603c;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  opacity: 1;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.auth-submit:hover {
+  background: #123f29;
+  color: #ffffff;
+}
+
+.auth-submit:active {
+  transform: scale(0.99);
+}
+
+.auth-submit:disabled {
+  background: #6c806f;
+  color: #ffffff;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+/* Error or success message */
+.auth-message {
+  margin: 14px 0 0;
+  padding: 10px;
+  border-radius: 7px;
+  background: #f8e8df;
+  color: #8a2f1d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Back button */
+.back-button {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border: 1.5px solid #1d603c;
+  border-radius: 9px;
+  background: transparent;
+  color: #1d603c;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  opacity: 1;
+}
+
+.back-button:hover {
+  background: #e7eee5;
+  color: #123f29;
+}
+
+@media (max-width: 480px) {
+  .citizen-auth-card {
+    padding: 24px 20px;
+  }
+
+  .citizen-auth-card h1 {
+    font-size: 26px;
+  }
+}
