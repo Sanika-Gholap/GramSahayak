@@ -110,4 +110,4 @@ cd GramSahayak
 - Start MySQL Server.
 - Create the database `gramsahayak_db`.
 - Configure the database connection in the backend's `application.properties`.
-- Set your own local
+- Set your own local.
